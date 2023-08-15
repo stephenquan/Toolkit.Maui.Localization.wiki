@@ -11,7 +11,7 @@ ListModel {
 
 ```c#
 // Person.cs - without CommunityToolkit
-class Person : INotifyPropertyChanged
+public class Person : INotifyPropertyChanged
 {
     private string _gName;
     public string GName
@@ -43,7 +43,7 @@ class Person : INotifyPropertyChanged
 
 ```c#
 // Person.cs - with CommmunityToolkit
-class Person : ObservableObject 
+public partial class Person : ObservableObject 
 { 
     [ObservableProperty] 
     property string _gName; 
@@ -54,7 +54,7 @@ class Person : ObservableObject
 
 ```c#
 // MainViewModel.cs 
-class MainViewModel : ObservableObject 
+public partial class MainViewModel : ObservableObject 
 {
     ObservableCollection<Person> People = new ObservableCollection<Person>{ 
         new Person("Bill", "Gates"), 
