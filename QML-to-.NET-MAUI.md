@@ -77,6 +77,10 @@ public partial class MainViewModel : ObservableObject
 
 ***
 
+# QML ColumnLayout -> C# Grid
+
+***
+
 # QML ListView -> C# ListView
 
 ```qml
