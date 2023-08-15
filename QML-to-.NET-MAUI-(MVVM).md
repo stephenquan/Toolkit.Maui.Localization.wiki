@@ -12,6 +12,17 @@ ListModel {
 # C# ObservableCollection
 
 ```c#
+// MainViewModel.cs 
+public partial class MainViewModel : ObservableObject 
+{
+    ObservableCollection<Person> People = new ObservableCollection<Person>{ 
+        new Person() { GName="Bill", SName="Gates" }, 
+        new Person() { GName="Jeff", SName="Bezos" } 
+     } 
+} 
+```
+
+```c#
 // Person.cs - without CommunityToolkit
 public class Person : INotifyPropertyChanged
 {
@@ -64,17 +75,6 @@ public partial class Person : ObservableObject
 
     public string FullName => _gName + " " + _sName;
 }
-```
-
-```c#
-// MainViewModel.cs 
-public partial class MainViewModel : ObservableObject 
-{
-    ObservableCollection<Person> People = new ObservableCollection<Person>{ 
-        new Person() { GName="Bill", SName="Gates" }, 
-        new Person() { GName="Jeff", SName="Bezos" } 
-     } 
-} 
 ```
 
 ***
