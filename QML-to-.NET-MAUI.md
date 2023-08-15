@@ -73,6 +73,7 @@ ListView {
     model: people
     delegate: Label { text: gname }
 } 
+```
 
 ```xaml
 <!-- MainView.xaml -->
