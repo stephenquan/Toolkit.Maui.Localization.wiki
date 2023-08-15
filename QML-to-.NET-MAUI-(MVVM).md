@@ -1,4 +1,4 @@
-# QML ListModel -> C# ObservableCollection
+# QML ListModel
 
 ```qml
 // MyApp.qml
@@ -8,6 +8,8 @@ ListModel {
     ListElement { gname: "Jeff"; sname: "Bezos" } 
 } 
 ```
+
+# C# ObservableCollection
 
 ```c#
 // Person.cs - without CommunityToolkit
@@ -77,7 +79,7 @@ public partial class MainViewModel : ObservableObject
 
 ***
 
-# QML ListView -> C# ListView
+# QML ListView
 
 ```qml
 // MyApp.qml 
@@ -86,6 +88,8 @@ ListView {
     delegate: Label { text: gname }
 } 
 ```
+
+# C# ListView
 
 ```xaml
 <!-- MainView.xaml -->
@@ -102,7 +106,7 @@ ListView {
 
 ***
 
-# QML Flow + Repeater -> C# FlexLayout + BindableLayout
+# QML Flow + Repeater
 
 ```qml
 // MyApp.qml
@@ -113,6 +117,8 @@ Flow {
     }
 } 
 ```
+
+# C# FlexLayout + BindableLayout
 
 ```xaml
 <!-- MainView.xaml -->
