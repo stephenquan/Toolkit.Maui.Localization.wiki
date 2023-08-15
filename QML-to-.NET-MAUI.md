@@ -45,11 +45,15 @@ public class Person : INotifyPropertyChanged
 // Person.cs - with CommmunityToolkit
 public partial class Person : ObservableObject 
 { 
-    [ObservableProperty] 
-    property string _gName;
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(FullName))]
+    private string _gName;
  
-    [ObservableProperty] 
-    Property string _sName; 
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(FullName))]
+    private string _sName; 
+
+    public string FullName => _gName + " " + _sName;
 }
 ```
 
