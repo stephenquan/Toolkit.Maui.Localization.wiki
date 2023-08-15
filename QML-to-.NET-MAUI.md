@@ -22,6 +22,7 @@ public class Person : INotifyPropertyChanged
             if (_gName == value) return;
             _gName = value;
             PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(GName));
+            PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(FullName));
         }
     }
 
@@ -34,7 +35,13 @@ public class Person : INotifyPropertyChanged
             if (_sName == value) return;
             _sName = value;
             PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(SName));
+            PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(FullName));
         }
+    }
+
+    public string FullName
+    {
+        get => GName + " " + SName;
     }
 
     public event PropertyChangedEventHandler PropertyChanged;
