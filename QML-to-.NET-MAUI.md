@@ -46,7 +46,8 @@ public class Person : INotifyPropertyChanged
 public partial class Person : ObservableObject 
 { 
     [ObservableProperty] 
-    property string _gName; 
+    property string _gName;
+ 
     [ObservableProperty] 
     Property string _sName; 
 }
