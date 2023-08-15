@@ -57,8 +57,8 @@ public partial class Person : ObservableObject
 public partial class MainViewModel : ObservableObject 
 {
     ObservableCollection<Person> People = new ObservableCollection<Person>{ 
-        new Person("Bill", "Gates"), 
-        new Person("Jeff", "Bezos") 
+        new Person() { GName="Bill", SName="Gates" }, 
+        new Person() { GName="Jeff", SName="Bezos" } 
      } 
 } 
 ```
