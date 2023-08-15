@@ -10,7 +10,37 @@ ListModel {
 ```
 
 ```c#
-// Person.cs 
+// Person.cs - without CommunityToolkit
+class Person : INotifyPropertyChanged
+{
+    private string _gName;
+    public string GName
+    {
+        get => _gName;
+        set
+        {
+            if (_gName == value) return;
+            _gName = value;
+            PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(GName));
+        }
+    }
+
+    private string _sName;
+    public string SName
+    {
+        get => _sName;
+        set
+        {
+            if (_sName == value) return;
+            _sName = value;
+            PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(SName));
+        }
+    }
+
+    public event PropertyChangedEventHandler PropertyChanged;
+}
+
+// Person.cs - with CommmunityToolkit
 class Person : ObservableObject 
 { 
     [ObservableProperty] 
