@@ -20,6 +20,8 @@ ColumnLayout {
 </Grid>
 ```
 
+***
+
 # QML ScrollView + ColumnLayout
 
 ```qml
