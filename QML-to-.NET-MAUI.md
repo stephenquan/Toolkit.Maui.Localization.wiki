@@ -39,7 +39,9 @@ class Person : INotifyPropertyChanged
 
     public event PropertyChangedEventHandler PropertyChanged;
 }
+```
 
+```c#
 // Person.cs - with CommmunityToolkit
 class Person : ObservableObject 
 { 
