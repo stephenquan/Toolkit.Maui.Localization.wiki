@@ -1,4 +1,4 @@
-# QML ColumnLayout to C# Grid
+# QML ColumnLayout
 
 ```qml
 ColumnLayout {
@@ -9,6 +9,8 @@ ColumnLayout {
 }
 ```
 
+# C# Grid
+
 ```xaml
 <!-- MainPage.xaml -->
 <Grid RowDefinitions="Auto,*,Auto">
@@ -18,7 +20,7 @@ ColumnLayout {
 </Grid>
 ```
 
-# QML ScrollView + ColumnLayout to C# ScrollView + VerticalStackLayout
+# QML ScrollView + ColumnLayout
 
 ```qml
 ScrollView {
@@ -30,6 +32,8 @@ ScrollView {
     }
 }
 ```
+
+# C# ScrollView + VerticalStackLayout
 
 ```xaml
 <!-- MainPage.xaml -->
