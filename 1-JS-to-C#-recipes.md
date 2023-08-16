@@ -35,9 +35,11 @@ List<int> Squares = Numbers.Select(n => n * n).ToList(); // [0,1,4,9,16,25,36,49
 
 # JSON.stringify and JSON.parse
 
+```js
 let person = { "gname": "John", "sname": "Doe" };
 let json = JSON.stringify(person); // {"gname":"John","sname":"Doe"}
 let personCopy = JSON.parse(json); // { "gname": "John", "sname": "Doe" };
+```
 
 # C# JsonSerializer
 
