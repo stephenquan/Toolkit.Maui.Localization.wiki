@@ -1,7 +1,9 @@
-# YouTube
+# .NET MAUI documentation
 
-## James Montemagno
+https://learn.microsoft.com/en-us/dotnet/maui/
 
-### MVVM Source Generators: Never Write MVVM Boilerplate Code Again!
+# YouTube: James Montemagno
+
+## MVVM Source Generators: Never Write MVVM Boilerplate Code Again!
 
 https://www.youtube.com/watch?v=aCxl0z04BN8&list=PLqKhGrYGEoKfU0vx6TK6quVcpiOsBDkIV
