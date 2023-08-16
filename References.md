@@ -1,0 +1,7 @@
+# YouTube
+
+## James Montemagno
+
+### MVVM Source Generators: Never Write MVVM Boilerplate Code Again!
+
+https://www.youtube.com/watch?v=aCxl0z04BN8&list=PLqKhGrYGEoKfU0vx6TK6quVcpiOsBDkIV
