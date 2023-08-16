@@ -56,3 +56,22 @@ class Person
     public string? SName { get; set; }
 }
 ```
+
+***
+
+# JS numbers in random order
+
+```js
+let numbers = [0,1,2,3,4,5,6,7,8,9];
+let shuffledNumbers = [...numbers];
+shuffledNumbers.sort(x => Math.random());
+```
+
+# C# numbers in random order
+
+```c#
+List<int> numbers = Enumerable.Range(0, 10).ToList();
+Random random = new Random();
+List<int> shuffledNumbers = numbers.OrderBy(x => random.Next()).ToList();
+```
+
