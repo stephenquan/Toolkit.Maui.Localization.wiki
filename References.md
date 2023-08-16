@@ -2,6 +2,14 @@
 
 https://learn.microsoft.com/en-us/dotnet/maui/
 
+# CommunityToolkit.Mvvm
+
+https://learn.microsoft.com/en-us/dotnet/communitytoolkit/mvvm/
+
+# CommunityToolkit.Maui
+
+https://learn.microsoft.com/en-us/dotnet/communitytoolkit/maui/
+
 # YouTube: James Montemagno
 
 https://www.youtube.com/@JamesMontemagno
