@@ -24,14 +24,22 @@ Markup extension for implementing Binding that has support for working with loca
 # Examples
 
 ```xaml
-<Button Text={i18n:LocalizeBinding Count,
-                                   LocalizeFormat=BTN_CLICKED_N_TIMES,
-                                   LocalizeOne=BTN_CLICKED_1_TIME,
-                                   LocalizeZero=BTN_CLICK_ME}
-        Clicked="OnCounterClicked" />
+<ContentPage xmlns:i18n="clr-namespace:Toolkit.Maui.Localization;assembly=Toolkit.Maui.Localization">
+    <VerticalStackLayout>
+        <Button Text={i18n:LocalizeBinding Count,
+                                           LocalizeFormat=BTN_CLICKED_N_TIMES,
+                                           LocalizeOne=BTN_CLICKED_1_TIME,
+                                           LocalizeZero=BTN_CLICK_ME}
+                Clicked="OnCounterClicked" />
+    </VerticalStackLayout>
+</ContentPage>
 ```
 
 ```xaml
-<Label Text={i18n:LocalizeBinding, CurrentDateTime,
-                                   LocalizeFormat=LBL_TODAY_IS" />
+<ContentPage xmlns:i18n="clr-namespace:Toolkit.Maui.Localization;assembly=Toolkit.Maui.Localization">
+    <VerticalStackLayout>
+        <Label Text={i18n:LocalizeBinding, CurrentDateTime,
+                                           LocalizeFormat=LBL_TODAY_IS" />
+    </VerticalStackLayout>
+</ContentPage>
 ```
