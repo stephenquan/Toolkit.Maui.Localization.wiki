@@ -10,13 +10,7 @@ Main singleton with properties, methods, and events for localization.
 | ----------------- | ----------------------------------------------------- |
 | Culture           | Gets or sets the culture used by the resource manager |
 | IsRightToLeft     | Gets the current writing system text direction        |
-| SetCultureCommand | ICommand version of SetCulture                        |
-
-# Methods
-
-| Method     | Description                               |
-| ---------- | ----------------------------------------- |
-| SetCulture | Sets culture used by the resource manager |
+| SetCultureCommand | ICommand that sets the culture                        |
 
 # Events
 
