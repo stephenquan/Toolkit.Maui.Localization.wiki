@@ -4,7 +4,7 @@ LocalizationManager singleton
 
 Namespace: Toolkit.Maui.Localization
 
-Main singleton with properties, methods, and events for localization.
+Main singleton with properties, and events for localization.
 
 # Properties
 
