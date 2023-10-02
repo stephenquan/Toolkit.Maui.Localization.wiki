@@ -6,7 +6,6 @@ The `PluralConverter` is a multi-value converter for a `MultiBinding` that conta
 <ContentPage xmlns:i18n="clr-namespace:Toolkit.Maui.Localization;assembly=Toolkit.Maui.Localization">
     <ContentPage.Resources>
         <ResourceDictionary>
-            <i18n:StringFormatConverter x:Key="StringFormatConverter"/>
             <i18n:PluralConverter x:Key="PluralConverter"/>
         </ResourceDictionary>
     </ContentPage.Resources>
