@@ -1,3 +1,9 @@
+StringFormatConverter IMultiValueConverter
+
+# Definition
+
+Namespace: Toolkit.Maui.Localization
+
 The `StringFormatConverter` is a multi-value converter for a `MultiBinding` where the localize string format is supplied at the end of the `MultiBinding`. The `StringFormatConverter` will use that string format and apply using values from the other bindings as input parameters.
 
 # Examples
