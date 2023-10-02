@@ -7,5 +7,5 @@ Toolkit.Maui.Localization Namespace
 | [LocalizeBindingExtension](LocalizeBindingExtension) | Markup extension with Binding, Localize, and Plural capabilities             |
 | [LocalizeExtension](LocalizeExtension) | Markup extension that provides strings                                       |
 | [LocalizeLayoutExtension](LocalizeLayoutExtension) | Markup extension for LeftToRight / RightToLeft switching                     |
-| PluralConverter                 | IMultiValueConverter for your MultiBinding to implement Plural               |
-| StringFormatConverter           | IMultiValueConverter for your MultiBinding to provide strings with arguments |
+| [PluralConverter](PluralConverter) | IMultiValueConverter for your MultiBinding to implement Plural               |
+| [StringFormatConverter](StringFormatConverter) | IMultiValueConverter for your MultiBinding to provide strings with arguments |
