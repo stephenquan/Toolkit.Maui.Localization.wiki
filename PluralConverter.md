@@ -1,4 +1,4 @@
-The `PluralConverter` is a multi-value converter for a `MultiBinding` that contains a `Binding` to a value and up to 3 strings provide by `LocalizeBinding`. Depending on the value given, one of the strings will be used.
+The `PluralConverter` is a multi-value converter for a `MultiBinding` that contains multiple `Binding` to your values. The last three (3) values must contain localized resource strings provided by `LocalizeBinding` for the plural, singular and zero cases. Depending on the first binding value given, one of the three (3) localized resource strings will be used.
 
 # Examples
 
